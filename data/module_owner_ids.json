@@ -1,0 +1,8 @@
+{
+  "camera": "ou_imaging_owner",
+  "os": "ou_os_owner",
+  "battery": "ou_battery_owner",
+  "performance": "ou_performance_owner",
+  "audio": "ou_audio_owner",
+  "general": "ou_default_pm"
+}

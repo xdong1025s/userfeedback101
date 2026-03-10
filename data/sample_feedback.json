@@ -1,0 +1,46 @@
+[
+  {
+    "channel": "reddit",
+    "external_id": "r-1001",
+    "author": "user_a",
+    "content": "After the latest OS update, my phone crashes when opening camera in night mode. Please fix this quickly.",
+    "created_at": "2026-03-05T08:20:00",
+    "language": "en",
+    "link": "https://reddit.com/r/nothing/1001",
+    "thread_id": "thread-reddit-01",
+    "metadata": {"upvotes": 15}
+  },
+  {
+    "channel": "google_play",
+    "external_id": "gp-3391",
+    "author": "user_b",
+    "content": "续航这周明显变差，待机一晚上掉电 18%，希望尽快优化电池策略。",
+    "created_at": "2026-03-05T09:05:00",
+    "language": "zh",
+    "link": "https://play.google.com/store/apps/details?id=demo.review.3391",
+    "thread_id": "gp-review-3391",
+    "metadata": {"rating": 2}
+  },
+  {
+    "channel": "nothing_community",
+    "external_id": "nc-8891",
+    "author": "power_user",
+    "content": "Love the new audio tuning. Speaker balance is much better now, thank you team!",
+    "created_at": "2026-03-05T10:10:00",
+    "language": "en",
+    "link": "https://community.nothing.tech/t/8891",
+    "thread_id": "community-8891",
+    "metadata": {"likes": 42}
+  },
+  {
+    "channel": "gmail",
+    "external_id": "gm-223",
+    "author": "enterprise_user",
+    "content": "功能建议：希望在相机里增加专业模式下直方图显示，并支持自定义曝光步长，这对创作者很有帮助。",
+    "created_at": "2026-03-05T11:35:00",
+    "language": "zh",
+    "link": null,
+    "thread_id": "gmail-thread-223",
+    "metadata": {"subject": "Camera Pro Feature Request"}
+  }
+]

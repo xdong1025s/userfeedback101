@@ -1,0 +1,26 @@
+[
+  {
+    "source_channel": "reddit",
+    "source_item_id": "t3_phase2_1001",
+    "source_thread_id": "t3_phase2_1001",
+    "author": "reddit_power_user",
+    "content": "Phone crashes after update when opening camera. This is blocking daily use.",
+    "created_at": "2026-03-05T07:25:00+00:00",
+    "source_link": "https://reddit.com/r/nothing/comments/phase2_1001",
+    "raw_payload": {"subreddit": "nothing", "permalink": "/r/nothing/comments/phase2_1001"},
+    "fetched_at": "2026-03-05T07:27:00+00:00",
+    "metadata": {"subreddit": "nothing", "parent_id": null}
+  },
+  {
+    "source_channel": "reddit",
+    "source_item_id": "t3_phase2_1002",
+    "source_thread_id": "t3_phase2_1002",
+    "author": "camera_enthusiast",
+    "content": "Feature request: please add histogram in pro mode and faster RAW export.",
+    "created_at": "2026-03-05T09:10:00+00:00",
+    "source_link": "https://reddit.com/r/nothing/comments/phase2_1002",
+    "raw_payload": {"subreddit": "nothing", "permalink": "/r/nothing/comments/phase2_1002"},
+    "fetched_at": "2026-03-05T09:12:00+00:00",
+    "metadata": {"subreddit": "nothing", "parent_id": null}
+  }
+]

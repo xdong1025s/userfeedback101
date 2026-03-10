@@ -1,0 +1,8 @@
+{
+  "camera": "@imaging_owner",
+  "os": "@os_owner",
+  "battery": "@battery_owner",
+  "performance": "@performance_owner",
+  "audio": "@audio_owner",
+  "general": "@pm_on_duty"
+}

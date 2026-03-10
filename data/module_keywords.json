@@ -1,0 +1,7 @@
+{
+  "camera": ["camera", "photo", "video", "night mode", "拍照", "相机", "录像"],
+  "os": ["os", "system", "update", "notification", "系统", "升级", "版本"],
+  "battery": ["battery", "drain", "charging", "power", "耗电", "电池", "充电"],
+  "performance": ["lag", "freeze", "stutter", "卡顿", "性能", "流畅"],
+  "audio": ["speaker", "mic", "volume", "audio", "声音", "麦克风", "音量"]
+}

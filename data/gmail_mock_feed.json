@@ -1,0 +1,26 @@
+[
+  {
+    "source_channel": "gmail",
+    "source_item_id": "gmail_phase2_2001",
+    "source_thread_id": "gmail_thread_2001",
+    "author": "user@example.com",
+    "content": "系统更新后无法开机，已经重启多次依然失败，请尽快协助。",
+    "created_at": "2026-03-05T08:45:00+00:00",
+    "source_link": null,
+    "raw_payload": {"threadId": "gmail_thread_2001", "subject": "Critical boot issue"},
+    "fetched_at": "2026-03-05T08:46:00+00:00",
+    "metadata": {"subject": "Critical boot issue"}
+  },
+  {
+    "source_channel": "gmail",
+    "source_item_id": "gmail_phase2_2002",
+    "source_thread_id": "gmail_thread_2002",
+    "author": "fan@example.com",
+    "content": "Love the smooth performance after the patch, thank you team.",
+    "created_at": "2026-03-05T11:05:00+00:00",
+    "source_link": null,
+    "raw_payload": {"threadId": "gmail_thread_2002", "subject": "Thanks"},
+    "fetched_at": "2026-03-05T11:06:00+00:00",
+    "metadata": {"subject": "Thanks"}
+  }
+]
